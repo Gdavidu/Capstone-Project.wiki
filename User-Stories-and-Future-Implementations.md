@@ -8,7 +8,7 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 * I would like the signup option to only appear when there is no current user
 * When I'm on the signup form:
-   * I would like to be able to enter my email, username, preferred password, and profile picture on a clearly laid out form.
+   * I would like to be able to enter my email, username, preferred password, and zipcode on a clearly laid out form.
    * I would like the website to log me in upon successful completion of the sign-up form.
 * When I enter invalid data on the sign-up form:
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill forms I entered valid data into.
@@ -102,3 +102,6 @@
 ## Following
 * Logged in users can follow and unfollow other users.
 * Logged in users can view their followers and who they follow.
+
+## Ratings
+* Logged in users can rate other users comments
