@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 
-![Db Diagram not loaded ):](https://imgur.com/qvT3RRo)
+![Db Diagram not loaded ):](https://soundcloudaudiofiles.s3.us-west-1.amazonaws.com/CapstoneYelpDB.png)
 
 # Backend Routes
 
