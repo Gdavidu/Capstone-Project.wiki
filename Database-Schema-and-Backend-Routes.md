@@ -1,5 +1,7 @@
 # Database Schema and Backend Routes
 
+![image](https://github.com/Gdavidu/Capstone-Project/assets/122952720/1b693eea-9014-4ee3-bc43-37e29dd0abca)
+
 
 # Backend Routes
 
