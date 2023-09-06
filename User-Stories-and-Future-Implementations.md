@@ -33,16 +33,17 @@
 * As a logged-in user I would like to be able to create a business.
    * I would like a button to "Add a Business" in the navigation bar to appear for logged in users that redirects to a form to create a new business on the site.
 * On the "Add a Business" form: 
-   *There are inputs to take all the relevant data for a new business posting i.e. location, website, phone number, and optional: pricings, hours, amenities and photos.
+   * There are inputs to take all the relevant data for a new business posting i.e. location, website, phone number, and optional: pricings, hours, amenities and photos.
    * I'd like there to be validators ensuring viable data is passed to the form and messages to the user upon submission that clearly state what is missing or what data they inputted that is not accepted. (Invalid form submissions will re-populate data)
    * Once a business is created, site should redirect to that specific business's page for continuity.
 ## View a Business
-* As a logged in or logged out user, I want to be able to click my profile and see a list of all my businesses.
-   * The list of my businesses on my profile, labelled "My Businesses", shall be clickable and redirect me to the detail page of my business.
-* As a logged in or logged out user, I want to be able to view a selection of the most recently reviewed businesses on the home page:
-   * On this home page, I should be able to see the 12 most recently reviewed businesses along with profile of the poster, review out of 5 stars and the review text preview.
-* As a logged in or logged out user, I want to be able to click on a business and be redirected to the business's page on the site
-   * Once on the business's page, I would like to see all the business's associated info and reviews.
+* As a logged in or logged out user:
+   * I want to be able to click my profile and see a list of all my businesses:
+      * The list of my businesses on my profile, labelled "My Businesses", shall be clickable and redirect me to the detail page of my business.
+   * I want to be able to view a selection of the most recently reviewed businesses on the home page:
+      * On this home page, I should be able to see the 12 most recently reviewed businesses along with profile of the poster, review out of 5 stars and the review text preview.
+   * I want to be able to click on a business and be redirected to the business's page on the site:
+      * Once on the business's page, I would like to see all the business's associated info and reviews.
 ## Update a Business
 * As a logged-in user I would like a button in my profile dropdown labelled "My Businesses" that would redirect to a page that lists all the businesses created by the user.
    * If the current user has no businesses yet, the page will read "You have not created a businesses yet".
@@ -68,7 +69,7 @@
    * A modal with a mandatory rating out of 5 stars and a description box that will contain the review text will appear.
       * This modal will have validations ensuring an input for both fields and a minimum character requirement for the review text.
       * New review modal will close upon clicking background of modal and discard review. New review will be posted upon submit and if validations for review are passed.
-      * Submitting a review should render my review on the site and the associated business's rating should factor in the new review.
+      * Submitting a review should render my review on the site and the associated business's rating should factor in the new review without a hard refresh.
 ## Viewing a Review
 * As a logged in or logged out user, I want to be able to view a selection of the most recent reviews:
    * On the site home page, the 12 most recent reviews will be displayed with the profile of the poster, stars given, review text preview, and the business the review is associated to.
