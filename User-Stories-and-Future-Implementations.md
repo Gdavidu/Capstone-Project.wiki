@@ -91,12 +91,14 @@
 
 # Future Implementations
 
-# Search
+## Search
 * User will be able to search businesses by name, category and location.
-* User will be able to search other users by name
+* User will be able to search other users by name.
 
-# AWS for picture uploads
+## AWS for picture uploads
+* Images on site will be hosted by AWS.
+* User uploads to site will be linked to an AWS bucket and persist.
 
-# Following
+## Following
 * Logged in users can follow and unfollow other users.
 * Logged in users can view their followers and who they follow.
