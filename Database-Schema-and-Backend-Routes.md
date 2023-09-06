@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 
-![DB Diagram Not Loaded ):](https://imgur.com/a/0tqyttI)
+![Db Diagram not loaded ):](https://imgur.com/qvT3RRo)
 
 # Backend Routes
 
