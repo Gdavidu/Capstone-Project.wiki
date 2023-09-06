@@ -33,7 +33,7 @@
 * As a logged-in user I would like to be able to create a business.
    * I would like a button to "Add a Business" in the navigation bar to appear for logged in users that redirects to a form to create a new business on the site.
 * On the "Add a Business" form: 
-   * There are inputs to take all the relevant data for a new business posting i.e. location, website, phone number, and optional: pricings, hours, amenities and photos.
+   * There are inputs to take all the relevant data for a new business posting i.e. location, website, phone number, and optional: pricings, hours, amenities, categories, and photos.
    * I'd like there to be validators ensuring viable data is passed to the form and messages to the user upon submission that clearly state what is missing or what data they inputted that is not accepted. (Invalid form submissions will re-populate data)
    * Once a business is created, site should redirect to that specific business's page for continuity.
 ## View a Business
@@ -88,3 +88,15 @@
    * On my profile page, I want the list of my reviews to also have an DELETE button that will allow me to delete each of my posted reviews.
       * Upon clicking either of these DELETE buttons, a modal should pop up with two buttons that either cancel deleting the review or confirm the deletion.
       * Confirming the delete of the review will permanently delete the review from the site and the business detail page/profile page should render this change without a site reload.
+
+# Future Implementations
+
+# Search
+* User will be able to search businesses by name, category and location.
+* User will be able to search other users by name
+
+# AWS for picture uploads
+
+# Following
+* Logged in users can follow and unfollow other users.
+* Logged in users can view their followers and who they follow.
